@@ -1,0 +1,13 @@
+London
+New York
+Tokyo
+Paris
+Sydney
+Mumbai
+Berlin
+Toronto
+Dubai
+Singapore
+München
+Freiburg im Breisgau
+InvalidCity123
