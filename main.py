@@ -193,7 +193,7 @@ for stadt in staedte:
 
 
 
-
+export_to_csv(all_weather)
 
 display_table(all_weather)
 
