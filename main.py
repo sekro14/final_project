@@ -128,7 +128,7 @@ def display_rich_table(weather_list):
     table.add_column("Temp", style="magenta", justify="right")
     table.add_column("Feels", style="yellow", justify="right")
     table.add_column("Min", style="cyan", justify="right")
-    table.add_column("Max", style="red", justify="right")
+    table.add_column("Max", style="dark_orange", justify="right")
     table.add_column("Hum%", style="green")
     table.add_column("Wind", style="grey70")
     table.add_column("Description", style="purple")

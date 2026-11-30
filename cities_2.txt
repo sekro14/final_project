@@ -11,3 +11,6 @@ Singapore
 München
 Freiburg im Breisgau
 InvalidCity123
+Dallas
+Fort Worth
+San Francisco
